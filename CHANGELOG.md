@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.2](https://github.com/seuros/probabilistic_machines/compare/probabilistic_machines/v0.6.1...probabilistic_machines/v0.6.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* ship Ruby 4.1 binaries in the platform gems ([1f0f31d](https://github.com/seuros/probabilistic_machines/commit/1f0f31dac381905bf44c62c49e031897765e6b14))
+
 ## [0.6.1](https://github.com/seuros/probabilistic_machines/compare/probabilistic_machines/v0.6.0...probabilistic_machines/v0.6.1) (2026-11-16)
 
 
