@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.4](https://github.com/seuros/probabilistic_machines/compare/probabilistic_machines/v0.6.3...probabilistic_machines/v0.6.4) (2026-12-31)
+
+
+### Bug Fixes
+
+* report why a shipped native binary failed to load ([a680f47](https://github.com/seuros/probabilistic_machines/commit/a680f476201b977d93434581395bdcc34c0030fa))
+
 ## [0.6.3](https://github.com/seuros/probabilistic_machines/compare/probabilistic_machines/v0.6.2...probabilistic_machines/v0.6.3) (2026-12-31)
 
 
