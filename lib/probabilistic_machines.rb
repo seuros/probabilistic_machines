@@ -30,11 +30,9 @@ end
 # Native is required: there is no pure-Ruby fallback. It defines every sketch
 # class and validates the Data values above.
 # Platform gems ship a binary per Ruby ABI; a source build leaves just one.
-begin
-  require "probabilistic_machines_native/#{RUBY_VERSION[/\A\d+\.\d+/]}/probabilistic_machines_native"
-rescue LoadError
-  require 'probabilistic_machines_native/probabilistic_machines_native'
-end
+shipped = File.join(__dir__, 'probabilistic_machines_native', RUBY_VERSION[/\A\d+\.\d+/],
+                    "probabilistic_machines_native.#{RbConfig::CONFIG['DLEXT']}")
+require File.exist?(shipped) ? shipped : 'probabilistic_machines_native/probabilistic_machines_native'
 
 module ProbabilisticMachines
   private_class_method :__hitter, :__centroid
