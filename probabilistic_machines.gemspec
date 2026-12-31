@@ -41,5 +41,16 @@ Gem::Specification.new do |spec|
   # A source install runs extconf.rb, which requires rb_sys/mkmf, and RubyGems
   # clears GEM_PATH while building the extension. Without this the build only
   # works where rb_sys happens to be installed globally.
-  spec.add_dependency 'rb_sys', '~> 0.9'
+
+  # Set by gems:native: one binary per staged Ruby ABI, nothing to compile.
+  if (platform = ENV.fetch('NATIVE_GEM_PLATFORM', nil))
+    abis = Dir['lib/probabilistic_machines_native/[0-9]*/'].map { Gem::Version.new(File.basename(it)) }.sort
+    spec.platform = Gem::Platform.new(platform)
+    spec.files = spec.files.reject { it.start_with?('ext/', 'Cargo.') }
+    spec.files += Dir['lib/probabilistic_machines_native/[0-9]*/probabilistic_machines_native.{so,bundle}']
+    spec.extensions = []
+    spec.required_ruby_version = [">= #{abis.first}", "< #{abis.last.segments[0]}.#{abis.last.segments[1] + 1}.dev"]
+  else
+    spec.add_dependency 'rb_sys', '~> 0.9'
+  end
 end
