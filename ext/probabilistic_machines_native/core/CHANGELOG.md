@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.1](https://github.com/seuros/probabilistic_machines/compare/probabilistic-machines-v0.6.0...probabilistic-machines-v0.6.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([3c02878](https://github.com/seuros/probabilistic_machines/commit/3c02878ea11e30a2bcdebed407445859c3c12ddb))
+
 ## [0.6.0](https://github.com/seuros/probabilistic_machines/compare/probabilistic-machines-v0.5.0...probabilistic-machines-v0.6.0) (2026-11-16)
 
 
